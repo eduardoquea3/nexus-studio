@@ -5,6 +5,8 @@ import json
 from pathlib import Path
 import unittest
 
+import utils.transport
+import utils.session
 ROOT = Path(__file__).resolve().parent.parent
 FONT_MAGIC = {
     ".ttf": (b"\x00\x01\x00\x00", b"OTTO"),
